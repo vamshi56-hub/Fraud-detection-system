@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fraud Detection App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>🚨 Fraud Detection Platform</h1>
+
+  <div class="container">
+    <h2>Upload CSV for Credit Card Fraud</h2>
+    <input type="file" id="creditFile">
+    <button onclick="upload('credit')">Predict Credit</button>
+
+    <h2>Upload CSV for Bank Transaction Fraud</h2>
+    <input type="file" id="bankFile">
+    <button onclick="upload('bank')">Predict Bank</button>
+
+    <div id="result"></div>
+  </div>
+  <canvas id="fraudChart" width="400" height="200"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
